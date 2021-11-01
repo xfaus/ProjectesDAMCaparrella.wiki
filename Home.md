@@ -12,4 +12,6 @@ Welcome to the ProjectesDAMCaparrella wiki!
 
 [Circuit Caparrella](https://drive.google.com/file/d/1QmLyK4kIQ8Rk4hKrwL038HxJn09cNmCC/view?usp=sharing)
 
+[Covid App](https://drive.google.com/file/d/1466t_Htgw3CG_n-2i-ZMb1VHjIAOgBrg/view?usp=sharing)
+
 
