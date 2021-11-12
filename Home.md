@@ -1,4 +1,4 @@
-Welcome to the ProjectesDAMCaparrella wiki!
+Welcome to the Projectes DAM (Desenvolupament d'Aplicacions Multiplataforma) Caparrella wiki!
 
 2021
 
