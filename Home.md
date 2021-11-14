@@ -1,4 +1,4 @@
-Welcome to the Projectes del cicle d'informàtica de GS (Grau Superior) de DAM (Desenvolupament d'Aplicacions Multiplataforma) de la Caparrella wiki!
+Benvinguts a la web dels projetes del cicle d'informàtica de GS (Grau Superior) de DAM (Desenvolupament d'Aplicacions Multiplataforma), de l'IES la Caparrella de Lleida !
 
 2021
 
