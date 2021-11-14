@@ -1,4 +1,4 @@
-Welcome to the Projectes DAM (Desenvolupament d'Aplicacions Multiplataforma) Caparrella wiki!
+Welcome to the Projectes del cicle d'informàtica de GS (Grau Superior) de DAM (Desenvolupament d'Aplicacions Multiplataforma) de la Caparrella wiki!
 
 2021
 
